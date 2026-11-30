@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**22 open roles · 3 new this week · 5,957 companies tracked · updated Nov 29, 2026 at 23:59 UTC**
+**21 open roles · 2 new this week · 5,957 companies tracked · updated Nov 30, 2026 at 07:56 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -13,13 +13,12 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 **🔔 New roles in your inbox:** [subscribe by email](https://rohan-droid7341.github.io/job-for-freshers/#subscribe) - one email a day, only when new jobs actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FRohan-droid7341%2Fjob-for-freshers%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## New Grad — Entry Level (All Batches)  (22 open)
+## New Grad — Entry Level (All Batches)  (21 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
 | Emerson Electric | System Engineer | Software | B.Tech/BS | PUNE, MAHARASHTRA, India | Nov 27, 2026 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014629) |
 | Aera Technology | Associate Developer Support Engineer | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
-| Meesho | Software Engineer I - Backend  (Kirana Club) | Software | B.Tech/BS | Bangalore, Karnataka | Nov 18, 2026 | [Apply](https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702) |
 | Welo Global | Associate Software Localization Engineer | Software | — | Gurgaon, India | Nov 18, 2026 | [Apply](https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95) |
 | Parspec | Software Engineer - 1 (Backend) | Software | B.Tech/BS | Hybrid - Bangalore, India | Nov 17, 2026 | [Apply](https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b) |
 | Crowe | Junior AI Platform Engineer | Data & ML/AI | 2+ Yrs<br>B.Tech/BS | Hyderabad Telangana India | Nov 12, 2026 | [Apply](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Hyderabad-Telangana-India/Junior-AI-Platform-Engineer_R-52641) |
@@ -114,7 +113,7 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 | Roblox | ~Sep | ~Sep · any day now | ⏳ waiting |
 | Stripe | ~Sep | ~Sep · any day now | ⏳ waiting |
 | D.E. Shaw | ~Oct | ~Oct · any day now | ⏳ waiting |
-| Coinbase | ~Dec | ~Dec · in ~2d | ⏳ waiting |
+| Coinbase | ~Dec | ~Dec · in ~1d | ⏳ waiting |
 
 _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-freshers/#radar). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
@@ -123,6 +122,7 @@ _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-fres
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Meesho | Software Engineer I - Backend  (Kirana Club) | new_grad | 2026-11-30 |
 | Accor | Junior AI Engineer | new_grad | 2026-11-28 |
 | Crowe | Junior AI Functional Consultant | new_grad | 2026-11-28 |
 | Crowe | Junior Software Engineer 1 | new_grad | 2026-11-28 |
@@ -147,7 +147,6 @@ _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-fres
 | Amazon | Software Development Engineer I | new_grad | 2026-11-16 |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | new_grad | 2026-11-16 |
 | Cummins | Data Engineer 1 | new_grad | 2026-11-16 |
-| Amazon | Software Development Engineer, Prime Video Live Events - Sports Data Platform | new_grad | 2026-11-16 |
 
 </details>
 
@@ -166,7 +165,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,957 companies across 18 ATS platforms · 94% fetch success · completed in 160.5s · median detection latency 721 min · real posted dates on 95% of open roles._
+_Engine (last run): 5,957 companies across 18 ATS platforms · 97% fetch success · completed in 78.0s · median detection latency 721 min · real posted dates on 95% of open roles._
 
 ## Platforms Scraped
 
