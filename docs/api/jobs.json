@@ -1,8 +1,27 @@
 {
- "generated_at": "2026-12-01T15:46:37Z",
+ "generated_at": "2026-12-02T15:15:21Z",
  "source": "https://github.com/Rohan-droid7341/job-for-freshers",
- "count": 21,
+ "count": 22,
  "jobs": [
+  {
+   "id": "greenhouse:smartsheet:8437604",
+   "company": "Smartsheet",
+   "title": "System Engineer ll",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Software",
+   "location": "Bangalore, INDIA",
+   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8437604",
+   "posted_at": "2026-12-02T07:38:00-05:00",
+   "first_seen_at": "2026-12-02T15:15:21Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "Python",
+    "Linux"
+   ],
+   "source": "greenhouse"
+  },
   {
    "id": "workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
    "company": "agilon health",
