@@ -1,8 +1,42 @@
 {
- "generated_at": "2026-12-02T15:15:21Z",
+ "generated_at": "2026-12-03T19:36:51Z",
  "source": "https://github.com/Rohan-droid7341/job-for-freshers",
- "count": 22,
+ "count": 24,
  "jobs": [
+  {
+   "id": "workday:gehc:/job/Bengaluru/Graduate-Engineer-Trainee_R4050262-1",
+   "company": "GE Healthcare",
+   "title": "Graduate Engineer Trainee",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Software",
+   "location": "Bengaluru",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Bengaluru/Graduate-Engineer-Trainee_R4050262-1",
+   "posted_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-03T19:36:51Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [],
+   "source": "workday"
+  },
+  {
+   "id": "greenhouse:point72:8932971002",
+   "company": "Point72",
+   "title": "System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Software",
+   "location": "India",
+   "url": "https://boards.greenhouse.io/point72/jobs/8932971002?gh_jid=8932971002",
+   "posted_at": "2026-12-03T05:07:27-05:00",
+   "first_seen_at": "2026-12-03T19:36:51Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "Python"
+   ],
+   "source": "greenhouse"
+  },
   {
    "id": "greenhouse:smartsheet:8437604",
    "company": "Smartsheet",
