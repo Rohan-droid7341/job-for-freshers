@@ -6262,6 +6262,11 @@
     "site": "ChipotleCareers"
   },
   {
+    "name": "CHIRP Robotics",
+    "slug": "chirprobotics",
+    "ats": "lever"
+  },
+  {
     "name": "Choice Hotels",
     "slug": "choicehotels",
     "ats": "workday",
@@ -7724,6 +7729,11 @@
     "name": "CostcoIT",
     "slug": "costcoit",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Costello Medical",
+    "slug": "costello-medical",
+    "ats": "workable"
   },
   {
     "name": "Cottingham & Butler",
@@ -22505,6 +22515,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Pacific Defense",
+    "slug": "pacific-defense",
+    "ats": "workable"
+  },
+  {
     "name": "Pacific Fusion",
     "slug": "pacificfusion",
     "ats": "greenhouse"
@@ -23560,6 +23575,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Podium Automation",
+    "slug": "podium-automation",
+    "ats": "ashby"
+  },
+  {
     "name": "POET",
     "slug": "poet",
     "ats": "workday",
@@ -24497,6 +24517,13 @@
     "name": "Quest Analytics",
     "slug": "questanalytics",
     "ats": "lever"
+  },
+  {
+    "name": "Quest Diagnostics",
+    "slug": "hdox.fa.us6.oraclecloud.com",
+    "ats": "oracle",
+    "host": "hdox.fa.us6.oraclecloud.com",
+    "site": "CX_1"
   },
   {
     "name": "Queueco",
@@ -27612,6 +27639,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Sonatype",
+    "slug": "sonatype",
+    "ats": "lever"
+  },
+  {
     "name": "Sono Bello",
     "slug": "sonobello",
     "ats": "greenhouse"
@@ -28179,6 +28211,11 @@
     "ats": "lever"
   },
   {
+    "name": "Starfish Space",
+    "slug": "starfish-space-inc",
+    "ats": "ashby"
+  },
+  {
     "name": "Starling Bank",
     "slug": "starling-bank",
     "ats": "workable"
@@ -28486,6 +28523,11 @@
     "name": "Subtotal",
     "slug": "subtotal",
     "ats": "ashby"
+  },
+  {
+    "name": "Success Academy Charter School",
+    "slug": "successacademycharterschool",
+    "ats": "greenhouse"
   },
   {
     "name": "SuccessKPI",
@@ -32958,6 +33000,13 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "woodmaccareers"
+  },
+  {
+    "name": "Woods Hole Oceanographic Institution",
+    "slug": "whoi",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "WHOI-External"
   },
   {
     "name": "Woodward Governor",
