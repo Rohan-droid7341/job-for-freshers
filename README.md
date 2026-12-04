@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**26 open roles · 5 new this week · 5,992 companies tracked · updated Dec 04, 2026 at 10:44 UTC**
+**25 open roles · 4 new this week · 6,001 companies tracked · updated Dec 04, 2026 at 20:44 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -13,14 +13,13 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 **🔔 New roles in your inbox:** [subscribe by email](https://rohan-droid7341.github.io/job-for-freshers/#subscribe) - one email a day, only when new jobs actually appeared, one-click unsubscribe. (Prefer RSS-to-email? [Feedrabbit works too](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2FRohan-droid7341%2Fjob-for-freshers%2Fmain%2Fdocs%2Ffeed.xml).)
 ---
 
-## New Grad — Entry Level (All Batches)  (26 open)
+## New Grad — Entry Level (All Batches)  (25 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
 | Take Two | Junior HR Technology Analyst 🆕 | Other | B.Tech/BS | Bangalore, Karnataka, India | Dec 03, 2026 | [Apply](https://job-boards.greenhouse.io/taketwo/jobs/8396767) |
 | Point72 | System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune 🆕 | Software | — | India | Dec 03, 2026 | [Apply](https://boards.greenhouse.io/point72/jobs/8932971002?gh_jid=8932971002) |
 | GE Healthcare | Graduate Engineer Trainee 🆕 | Software | B.Tech/BS | Bengaluru | Dec 03, 2026 | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Bengaluru/Graduate-Engineer-Trainee_R4050262-1) |
-| Smartsheet | System Engineer ll 🆕 | Software | 2+ Yrs | Bangalore, INDIA | Dec 02, 2026 | [Apply](https://job-boards.greenhouse.io/smartsheet/jobs/8437604) |
 | agilon health | Associate Software Engineer | Software | 2+ Yrs | India_Bangalore | Nov 30, 2026 | [Apply](https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1) |
 | Aera Technology | Associate Developer Support Engineer | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
 | Welo Global | Associate Software Localization Engineer | Software | — | Gurgaon, India | Nov 18, 2026 | [Apply](https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95) |
@@ -123,10 +122,11 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-freshers/#radar). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 16 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 14 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Smartsheet | System Engineer ll | new_grad | 2026-12-04 |
 | Emerson Electric | System Engineer | new_grad | 2026-12-01 |
 | Meesho | Software Engineer I - Backend  (Kirana Club) | new_grad | 2026-11-30 |
 | Accor | Junior AI Engineer | new_grad | 2026-11-28 |
@@ -140,9 +140,6 @@ _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-fres
 | Toast | Software Engineer-I | new_grad | 2026-11-25 |
 | Wabtec | System Engineer ( Doors) | new_grad | 2026-11-24 |
 | New Relic | Software Engineer 1 | new_grad | 2026-11-24 |
-| Eurofins | IT Infrastructure System Engineer - Linux | new_grad | 2026-11-20 |
-| Rippling | Software Engineer I | new_grad | 2026-11-20 |
-| Rippling | Software Engineer I - FullStack | new_grad | 2026-11-20 |
 
 </details>
 
@@ -161,7 +158,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,992 companies across 18 ATS platforms · 90% fetch success · completed in 493.8s · median detection latency 721 min · real posted dates on 92% of open roles._
+_Engine (last run): 6,001 companies across 18 ATS platforms · 92% fetch success · completed in 254.3s · median detection latency 721 min · real posted dates on 92% of open roles._
 
 ## Platforms Scraped
 
