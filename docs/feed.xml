@@ -5,14 +5,14 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7341.github.io/job-for-freshers/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7341/job-for-freshers"/>
-  <updated>2026-12-03T19:36:51Z</updated>
+  <updated>2026-12-04T10:44:28Z</updated>
   <entry>
-    <id>urn:intern-engine:workday:gehc:/job/Bengaluru/Graduate-Engineer-Trainee_R4050262-1</id>
-    <title>GE Healthcare: Graduate Engineer Trainee</title>
-    <link href="https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Bengaluru/Graduate-Engineer-Trainee_R4050262-1"/>
-    <updated>2026-12-03T19:36:51Z</updated>
+    <id>urn:intern-engine:greenhouse:taketwo:8396767</id>
+    <title>Take Two: Junior HR Technology Analyst</title>
+    <link href="https://job-boards.greenhouse.io/taketwo/jobs/8396767"/>
+    <updated>2026-12-04T10:44:28Z</updated>
     <category term="new_grad"/>
-    <summary>new_grad · Software · Bengaluru</summary>
+    <summary>new_grad · Other · Bangalore, Karnataka, India</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:point72:8932971002</id>
@@ -21,6 +21,14 @@
     <updated>2026-12-03T19:36:51Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · India · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:gehc:/job/Bengaluru/Graduate-Engineer-Trainee_R4050262-1</id>
+    <title>GE Healthcare: Graduate Engineer Trainee</title>
+    <link href="https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Bengaluru/Graduate-Engineer-Trainee_R4050262-1"/>
+    <updated>2026-12-03T19:36:51Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Software · Bengaluru</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:smartsheet:8437604</id>
@@ -165,6 +173,14 @@
     <updated>2026-10-03T17:50:30Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Data &amp; ML/AI · India (Remote)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:rippling:mykaarma:854ee9f5-885b-4c76-8e6f-0330a11cdc54</id>
+    <title>Mykaarma: Software Developer I</title>
+    <link href="https://ats.rippling.com/mykaarma/jobs/854ee9f5-885b-4c76-8e6f-0330a11cdc54"/>
+    <updated>2026-10-03T17:00:04Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Software · NOIDA, India</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:aspentech:/job/Noida/Software-Quality-Engineer-I_R9206</id>
