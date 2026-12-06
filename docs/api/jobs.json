@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T11:43:59Z",
+ "generated_at": "2026-12-06T20:25:46Z",
  "source": "https://github.com/Rohan-droid7341/job-for-freshers",
- "count": 25,
+ "count": 26,
  "jobs": [
   {
    "id": "greenhouse:taketwo:8396767",
@@ -316,6 +316,26 @@
     "JavaScript",
     "SQL",
     "Angular"
+   ],
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:stripe:8130876",
+   "company": "Stripe",
+   "title": "Software Engineer, New Grad",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Software",
+   "location": "Bangalore",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+   "posted_at": "2026-10-28T05:19:59-04:00",
+   "first_seen_at": "2026-10-31T19:31:01Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "Java",
+    "JavaScript",
+    "Scala"
    ],
    "source": "greenhouse"
   },
