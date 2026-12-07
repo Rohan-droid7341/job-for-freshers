@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-07T02:27:22Z",
+ "generated_at": "2026-12-07T13:05:47Z",
  "source": "https://github.com/Rohan-droid7341/job-for-freshers",
  "count": 26,
  "jobs": [
   {
-   "id": "greenhouse:taketwo:8396767",
-   "company": "Take Two",
-   "title": "Junior HR Technology Analyst",
+   "id": "oracle:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com:21625",
+   "company": "Citco",
+   "title": "Associate Data Analyst",
    "season": "new_grad",
    "season_inferred": false,
-   "category": "Other",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/taketwo/jobs/8396767",
-   "posted_at": "2026-12-03T22:29:14-05:00",
-   "first_seen_at": "2026-12-04T10:44:28Z",
+   "category": "Data & ML/AI",
+   "location": "Telangana, India",
+   "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21625",
+   "posted_at": "2026-12-07",
+   "first_seen_at": "2026-12-07T13:05:47Z",
    "salary": null,
    "stipend": null,
    "skills": [],
-   "source": "greenhouse"
+   "source": "oracle"
   },
   {
    "id": "greenhouse:point72:8932971002",
