@@ -5,7 +5,23 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7341.github.io/job-for-freshers/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7341/job-for-freshers"/>
-  <updated>2026-12-09T05:38:44Z</updated>
+  <updated>2026-12-09T20:40:38Z</updated>
+  <entry>
+    <id>urn:intern-engine:lever:aeratechnology:82c617f3-333b-4e91-b45c-f7990a2a8530</id>
+    <title>Aera Technology: Associate Data Scientist – Modeling, Analytics &amp; Pipelines</title>
+    <link href="https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530"/>
+    <updated>2026-12-09T20:40:38Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Data &amp; ML/AI · Pune, India · Python, SQL, PyTorch, TensorFlow, Pandas</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workday:agilonhealth:/job/India_Gurgaon/Associate-Software-Engineer_R003700-1</id>
+    <title>agilon health: Associate Software Engineer</title>
+    <link href="https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Gurgaon/Associate-Software-Engineer_R003700-1"/>
+    <updated>2026-12-09T20:40:38Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Software · India_Gurgaon · Python, Java, C#, TypeScript, JavaScript</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Eurofins:744000165900229</id>
     <title>Eurofins: Infrastructure Workspace IT System Engineer</title>
@@ -23,6 +39,14 @@
     <summary>new_grad · Data &amp; ML/AI · Telangana, India</summary>
   </entry>
   <entry>
+    <id>urn:intern-engine:greenhouse:taketwo:8396767</id>
+    <title>Take Two: Junior HR Technology Analyst</title>
+    <link href="https://job-boards.greenhouse.io/taketwo/jobs/8396767"/>
+    <updated>2026-12-04T10:44:28Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Other · Bangalore, Karnataka, India</summary>
+  </entry>
+  <entry>
     <id>urn:intern-engine:greenhouse:point72:8932971002</id>
     <title>Point72: System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune</title>
     <link href="https://boards.greenhouse.io/point72/jobs/8932971002?gh_jid=8932971002"/>
@@ -37,14 +61,6 @@
     <updated>2026-12-03T19:36:51Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · Bengaluru</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:agilonhealth:/job/India_Bangalore/Associate-Software-Engineer_R003701-1</id>
-    <title>agilon health: Associate Software Engineer</title>
-    <link href="https://agilonhealth.wd1.myworkdayjobs.com/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1"/>
-    <updated>2026-11-30T22:23:41Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Software · India_Bangalore · Python, Java, C#, TypeScript, JavaScript</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:aeratechnology:df1fa5a4-db11-4bd1-95a7-79c08b3109d2</id>
