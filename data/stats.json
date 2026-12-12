@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T23:18:16Z",
-  "duration_seconds": 265.9,
-  "companies_total": 6047,
+  "generated_at": "2026-12-12T14:43:56Z",
+  "duration_seconds": 552.5,
+  "companies_total": 6055,
   "companies_by_source": {
-    "greenhouse": 1304,
+    "greenhouse": 1306,
     "lever": 499,
     "smartrecruiters": 858,
-    "workable": 266,
+    "workable": 267,
     "ashby": 962,
-    "recruitee": 15,
-    "workday": 1710,
+    "recruitee": 16,
+    "workday": 1714,
     "rippling": 201,
     "oracle": 155,
     "amazon": 1,
@@ -22,22 +22,22 @@
     "eightfold": 1,
     "wellfound": 1
   },
-  "quarantined": 1642,
-  "fetched_ok": 4084,
-  "fetch_errors": 321,
+  "quarantined": 732,
+  "fetched_ok": 4130,
+  "fetch_errors": 1193,
   "errors_by_source": {
-    "lever": 4,
-    "workday": 264,
-    "ashby": 11,
-    "greenhouse": 9,
+    "workday": 1116,
+    "lever": 8,
+    "greenhouse": 10,
+    "ashby": 19,
     "rippling": 1,
-    "recruitee": 2,
-    "workable": 30
+    "oracle": 1,
+    "workable": 38
   },
-  "fetch_success_rate": 0.927,
-  "roles_matched": 14,
+  "fetch_success_rate": 0.776,
+  "roles_matched": 15,
   "roles_cycle_inferred": 0,
-  "dropped_no_year_in_title": 918,
+  "dropped_no_year_in_title": 929,
   "dropped_offcycle_by_text": 0,
   "roles_by_source": {
     "lever": 3,
@@ -45,27 +45,28 @@
     "amazon": 2,
     "smartrecruiters": 1,
     "greenhouse": 4,
+    "workday": 1,
     "rippling": 2
   },
   "roles_by_cycle": {
-    "new_grad": 14
+    "new_grad": 15
   },
   "roles_by_region": {
-    "India": 14
+    "India": 15
   },
-  "posted_date_coverage": 0.92,
+  "posted_date_coverage": 0.923,
   "enriched_this_run": 1,
   "enrichment_detail_fetches": 1,
-  "purged_this_run": 1,
+  "purged_this_run": 2,
   "new_this_run": 1,
-  "open_total": 25,
+  "open_total": 26,
   "detection_latency": {
-    "median_minutes": 734.4,
-    "sample_size": 92,
+    "median_minutes": 692.5,
+    "sample_size": 90,
     "window_days": 7
   },
   "posting_lifetime": {
     "median_days": 10,
-    "sample_size": 87
+    "sample_size": 85
   }
 }
