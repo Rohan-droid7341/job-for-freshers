@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**26 open roles · 4 new this week · 6,055 companies tracked · updated Dec 13, 2026 at 21:18 UTC**
+**26 open roles · 4 new this week · 6,056 companies tracked · updated Dec 14, 2026 at 13:45 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -17,10 +17,10 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Verifone | HR Technology Analyst 🆕 | Other | B.Tech/BS | Bengaluru, Karnataka, India | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/verifone/jobs/8231733003) |
+| Amazon | Systems Development Engineer I, FO Support, FO Support 🆕 | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
+| Verifone | HR Technology Analyst | Other | B.Tech/BS | Bengaluru, Karnataka, India | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/verifone/jobs/8231733003) |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
 | Eurofins | Infrastructure Workspace IT System Engineer | Software | M.Tech/MS | Bengaluru, KA, India | Dec 08, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165900229) |
-| Shell | Associate Software Engineer 🆕 | Software | B.Tech/BS | Bangalore RMZ-ECO WORLD | Dec 04, 2026 | [Apply](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Bangalore-RMZ-ECO-WORLD/Associate-Software-Engineer_R211866-1) |
 | Point72 | System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune | Software | — | India | Dec 03, 2026 | [Apply](https://boards.greenhouse.io/point72/jobs/8932971002?gh_jid=8932971002) |
 | GE Healthcare | Graduate Engineer Trainee | Software | B.Tech/BS | Bengaluru | Dec 03, 2026 | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Bengaluru/Graduate-Engineer-Trainee_R4050262-1) |
 | Aera Technology | Associate Developer Support Engineer | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
@@ -127,6 +127,7 @@ _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-fres
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Shell | Associate Software Engineer | new_grad | 2026-12-14 |
 | Citco | Associate Data Analyst | new_grad | 2026-12-11 |
 | agilon health | Associate Software Engineer | new_grad | 2026-12-11 |
 | AiPrise | Software Engineer I, Full Stack (Frontend Focused) (Bangalore, India) | new_grad | 2026-12-10 |
@@ -135,7 +136,6 @@ _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-fres
 | Crowe | Junior AI Platform Engineer | new_grad | 2026-12-08 |
 | Smartsheet | System Engineer ll | new_grad | 2026-12-04 |
 | Emerson Electric | System Engineer | new_grad | 2026-12-01 |
-| Meesho | Software Engineer I - Backend  (Kirana Club) | new_grad | 2026-11-30 |
 
 </details>
 
@@ -154,7 +154,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,055 companies across 18 ATS platforms · 95% fetch success · completed in 123.4s · median detection latency 692 min · real posted dates on 92% of open roles._
+_Engine (last run): 6,056 companies across 18 ATS platforms · 95% fetch success · completed in 124.5s · median detection latency 721 min · real posted dates on 92% of open roles._
 
 ## Platforms Scraped
 
