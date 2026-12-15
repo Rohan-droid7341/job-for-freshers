@@ -1,8 +1,45 @@
 {
- "generated_at": "2026-12-14T13:45:39Z",
+ "generated_at": "2026-12-15T12:01:39Z",
  "source": "https://github.com/Rohan-droid7341/job-for-freshers",
  "count": 26,
  "jobs": [
+  {
+   "id": "workday:procore:/job/IN---India---Bangalore/Software-Engineer-1_R0019243",
+   "company": "Procore Technologies",
+   "title": "Software Engineer 1",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Software",
+   "location": "IN - India - Bangalore",
+   "url": "https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/IN---India---Bangalore/Software-Engineer-1_R0019243",
+   "posted_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-15T12:01:39Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "Kotlin",
+    "Git"
+   ],
+   "source": "workday"
+  },
+  {
+   "id": "amazon:amazon:10627610",
+   "company": "Amazon",
+   "title": "Data Center Security Intern, Data Center Security",
+   "season": "2027",
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "Mumbai, Maharashtra, India",
+   "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security",
+   "posted_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-15T12:01:39Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "AWS"
+   ],
+   "source": "amazon"
+  },
   {
    "id": "amazon:amazon:10627762",
    "company": "Amazon",
@@ -357,38 +394,6 @@
     "Linux"
    ],
    "source": "workday"
-  },
-  {
-   "id": "amazon:amazon:10580008",
-   "company": "Amazon",
-   "title": "Software Development Engineer I",
-   "season": "new_grad",
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i",
-   "posted_at": "2026-10-15T00:00:00Z",
-   "first_seen_at": "2026-11-16T19:38:46Z",
-   "salary": null,
-   "stipend": null,
-   "skills": [],
-   "source": "amazon"
-  },
-  {
-   "id": "amazon:amazon:10580010",
-   "company": "Amazon",
-   "title": "Software Development Engineer I FTC",
-   "season": "new_grad",
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc",
-   "posted_at": "2026-10-15T00:00:00Z",
-   "first_seen_at": "2026-10-15T17:39:01Z",
-   "salary": null,
-   "stipend": null,
-   "skills": [],
-   "source": "amazon"
   },
   {
    "id": "workday:r1rcm:/job/Noida-India/Software-Engineer-I_R260000005491",
