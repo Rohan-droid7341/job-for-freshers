@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**26 open roles · 5 new this week · 6,076 companies tracked · updated Dec 16, 2026 at 06:06 UTC**
+**27 open roles · 6 new this week · 6,076 companies tracked · updated Dec 16, 2026 at 17:08 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -19,12 +19,13 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 |---|---|---|---|---|---|---|
 | Amazon | Data Center Security Intern, Data Center Security 🆕 | Data & ML/AI | B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 
-## New Grad — Entry Level (All Batches)  (25 open)
+## New Grad — Entry Level (All Batches)  (26 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| FactSet | Data Engineer I - Third Party Data Integration 🆕 | Data & ML/AI | B.Tech/BS | Hyderabad, IND | Dec 16, 2026 | [Apply](https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Data-Engineer-I---Third-Party-Data-Integration_R33995) |
 | Procore Technologies | Software Engineer 1 🆕 | Software | 2+ Yrs<br>B.Tech/BS | IN - India - Bangalore | Dec 15, 2026 | [Apply](https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/IN---India---Bangalore/Software-Engineer-1_R0019243) |
-| Amazon | Systems Development Engineer I, FO Support, FO Support 🆕 | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
+| Amazon | Systems Development Engineer I, FO Support, FO Support | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
 | Verifone | HR Technology Analyst | Other | B.Tech/BS | Bengaluru, Karnataka, India | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/verifone/jobs/8231733003) |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
 | Eurofins | Infrastructure Workspace IT System Engineer | Software | M.Tech/MS | Bengaluru, KA, India | Dec 08, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165900229) |
@@ -160,7 +161,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,076 companies across 18 ATS platforms · 73% fetch success · completed in 880.1s · median detection latency 722 min · real posted dates on 92% of open roles._
+_Engine (last run): 6,076 companies across 18 ATS platforms · 84% fetch success · completed in 512.9s · median detection latency 735 min · real posted dates on 92% of open roles._
 
 ## Platforms Scraped
 
