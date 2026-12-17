@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**27 open roles · 5 new this week · 6,080 companies tracked · updated Dec 16, 2026 at 23:59 UTC**
+**30 open roles · 8 new this week · 6,080 companies tracked · updated Dec 17, 2026 at 05:40 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -19,12 +19,14 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 |---|---|---|---|---|---|---|
 | Amazon | Data Center Security Intern, Data Center Security 🆕 | Data & ML/AI | B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 
-## New Grad — Entry Level (All Batches)  (26 open)
+## New Grad — Entry Level (All Batches)  (29 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
 | FactSet | Data Engineer I - Third Party Data Integration 🆕 | Data & ML/AI | B.Tech/BS | Hyderabad, IND | Dec 16, 2026 | [Apply](https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Data-Engineer-I---Third-Party-Data-Integration_R33995) |
 | Procore Technologies | Software Engineer 1 🆕 | Software | 2+ Yrs<br>B.Tech/BS | IN - India - Bangalore | Dec 15, 2026 | [Apply](https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/IN---India---Bangalore/Software-Engineer-1_R0019243) |
+| Welo Global | Artemis AI Data Rater - English (Canada) 🆕 | Data & ML/AI | 4–4 USD / per hour wage | India | Dec 14, 2026 | [Apply](https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3) |
+| Welo Global | Artemis AI Data Rater - English (UK) 🆕 | Data & ML/AI | 4–4 USD / per hour wage | India | Dec 14, 2026 | [Apply](https://jobs.lever.co/weloglobal/412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2) |
 | Amazon | Systems Development Engineer I, FO Support, FO Support | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
 | Verifone | HR Technology Analyst | Other | B.Tech/BS | Bengaluru, Karnataka, India | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/verifone/jobs/8231733003) |
 | Aera Technology | Associate Data Scientist – Modeling, Analytics & Pipelines | Data & ML/AI | B.Tech/BS | Pune, India | Dec 09, 2026 | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
@@ -47,6 +49,7 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 | ReliaQuest | Associate Software Engineer | Software | 0-1 Yr | Pune India Office | Aug 19, 2026 | [Apply](https://reliaquest.wd5.myworkdayjobs.com/ReliaQuest_Careers/job/Pune-India-Office/Associate-Software-Engineer_R15032) |
 | AspenTech | Software Quality Engineer I | Software | B.Tech/BS | Noida | Jul 07, 2026 | [Apply](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Noida/Software-Quality-Engineer-I_R9206) |
 | Silicon Laboratories | Engineer I - Software QA | Software | B.Tech/BS | Hyderabad | Feb 17, 2026 | [Apply](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Hyderabad/Engineer-I---Software-QA_20641-1) |
+| Rippling | Software Engineer I ( Workplace Management) 🆕 | Software | — | Bangalore, India | — | [Apply](https://ats.rippling.com/rippling/jobs/87795df3-1d6d-4897-925e-05f9bebbf819) |
 | Perle | Elite Research Scientist - Frontier AI Evaluation | Data & ML/AI | — | India (Remote) | — | [Apply](https://ats.rippling.com/perle/jobs/f14c681e-5431-4677-8faa-a7ab38464863) |
 | Mykaarma | Software Developer I | Software | — | NOIDA, India | — | [Apply](https://ats.rippling.com/mykaarma/jobs/854ee9f5-885b-4c76-8e6f-0330a11cdc54) |
 
@@ -161,7 +164,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,080 companies across 18 ATS platforms · 94% fetch success · completed in 194.5s · median detection latency 735 min · real posted dates on 92% of open roles._
+_Engine (last run): 6,080 companies across 18 ATS platforms · 94% fetch success · completed in 137.3s · median detection latency 754 min · real posted dates on 90% of open roles._
 
 ## Platforms Scraped
 
