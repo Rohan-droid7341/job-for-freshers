@@ -5,14 +5,14 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7341.github.io/job-for-freshers/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7341/job-for-freshers"/>
-  <updated>2026-12-17T05:40:22Z</updated>
+  <updated>2026-12-17T12:51:35Z</updated>
   <entry>
-    <id>urn:intern-engine:lever:weloglobal:812a2b59-cca6-4c21-aa65-24486cd298c3</id>
-    <title>Welo Global: Artemis AI Data Rater - English (Canada)</title>
-    <link href="https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3"/>
-    <updated>2026-12-17T05:40:22Z</updated>
+    <id>urn:intern-engine:workday:abcfinancial:/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700</id>
+    <title>ABC Fitness: Junior AI Engineer-1</title>
+    <link href="https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700"/>
+    <updated>2026-12-17T12:51:35Z</updated>
     <category term="new_grad"/>
-    <summary>new_grad · Data &amp; ML/AI · India · 4–4 USD / per hour wage</summary>
+    <summary>new_grad · Data &amp; ML/AI · Hyderabad Office, India. · Python, Java, TypeScript, LLMs, Node.js</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:weloglobal:412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2</id>
@@ -23,20 +23,12 @@
     <summary>new_grad · Data &amp; ML/AI · India · 4–4 USD / per hour wage</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:rippling:rippling:87795df3-1d6d-4897-925e-05f9bebbf819</id>
-    <title>Rippling: Software Engineer I ( Workplace Management)</title>
-    <link href="https://ats.rippling.com/rippling/jobs/87795df3-1d6d-4897-925e-05f9bebbf819"/>
+    <id>urn:intern-engine:lever:weloglobal:812a2b59-cca6-4c21-aa65-24486cd298c3</id>
+    <title>Welo Global: Artemis AI Data Rater - English (Canada)</title>
+    <link href="https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3"/>
     <updated>2026-12-17T05:40:22Z</updated>
     <category term="new_grad"/>
-    <summary>new_grad · Software · Bangalore, India</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:factset:/job/Hyderabad-IND/Data-Engineer-I---Third-Party-Data-Integration_R33995</id>
-    <title>FactSet: Data Engineer I - Third Party Data Integration</title>
-    <link href="https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Data-Engineer-I---Third-Party-Data-Integration_R33995"/>
-    <updated>2026-12-16T17:08:47Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Data &amp; ML/AI · Hyderabad, IND · Python, SQL, Pandas, GraphQL</summary>
+    <summary>new_grad · Data &amp; ML/AI · India · 4–4 USD / per hour wage</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10627610</id>
@@ -45,14 +37,6 @@
     <updated>2026-12-15T12:01:39Z</updated>
     <category term="2027"/>
     <summary>2027 · Data &amp; ML/AI · Mumbai, Maharashtra, India · AWS</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:procore:/job/IN---India---Bangalore/Software-Engineer-1_R0019243</id>
-    <title>Procore Technologies: Software Engineer 1</title>
-    <link href="https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/IN---India---Bangalore/Software-Engineer-1_R0019243"/>
-    <updated>2026-12-15T12:01:39Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Software · IN - India - Bangalore · Kotlin, Git</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10627762</id>
