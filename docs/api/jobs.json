@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T19:41:58Z",
+ "generated_at": "2026-12-18T00:25:17Z",
  "source": "https://github.com/Rohan-droid7341/job-for-freshers",
- "count": 28,
+ "count": 27,
  "jobs": [
   {
    "id": "workday:abcfinancial:/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700",
@@ -364,27 +364,6 @@
    "stipend": null,
    "skills": [],
    "source": "workday"
-  },
-  {
-   "id": "greenhouse:solarwinds:4743100005",
-   "company": "SolarWinds",
-   "title": "Associate Software Engineer",
-   "season": "new_grad",
-   "season_inferred": false,
-   "category": "Software",
-   "location": "Bangalore, India",
-   "url": "https://jobs.solarwinds.com/job-detail/?gh_jid=4743100005&gh_jid=4743100005",
-   "posted_at": "2026-11-02T04:14:13-05:00",
-   "first_seen_at": "2026-11-04T08:35:51Z",
-   "salary": null,
-   "stipend": null,
-   "skills": [
-    "Java",
-    "JavaScript",
-    "SQL",
-    "Angular"
-   ],
-   "source": "greenhouse"
   },
   {
    "id": "greenhouse:stripe:8130876",
