@@ -5,7 +5,7 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7341.github.io/job-for-freshers/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7341/job-for-freshers"/>
-  <updated>2026-12-22T16:45:36Z</updated>
+  <updated>2026-12-22T23:03:06Z</updated>
   <entry>
     <id>urn:intern-engine:lever:dnb:29bae4fa-f56b-47ad-9e47-4135f3b5f52d</id>
     <title>Dun &amp; Bradstreet: Data Engineer I (R-20408)</title>
@@ -21,14 +21,6 @@
     <updated>2026-12-22T16:45:36Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · Bengaluru, KA, India · Azure</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:abcfinancial:/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700</id>
-    <title>ABC Fitness: Junior AI Engineer-1</title>
-    <link href="https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700"/>
-    <updated>2026-12-17T12:51:35Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Data &amp; ML/AI · Hyderabad Office, India. · Python, Java, TypeScript, LLMs, Node.js</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:weloglobal:812a2b59-cca6-4c21-aa65-24486cd298c3</id>

@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**25 open roles · 4 new this week · 6,131 companies tracked · updated Dec 22, 2026 at 16:45 UTC**
+**24 open roles · 3 new this week · 6,131 companies tracked · updated Dec 22, 2026 at 23:03 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -19,13 +19,12 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 |---|---|---|---|---|---|---|
 | Amazon | Data Center Security Intern, Data Center Security | Data & ML/AI | B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 
-## New Grad — Entry Level (All Batches)  (24 open)
+## New Grad — Entry Level (All Batches)  (23 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
 | Dun & Bradstreet | Data Engineer I (R-20408) 🆕 | Data & ML/AI | B.Tech/BS | Hyderabad - India | Dec 22, 2026 | [Apply](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) |
 | Eurofins | Infrastructure Windows IT System Engineer 🆕 | Software | B.Tech/BS | Bengaluru, KA, India | Dec 22, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168497077) |
-| ABC Fitness | Junior AI Engineer-1 | Data & ML/AI | 2+ Yrs<br>B.Tech/BS | Hyderabad Office, India. | Dec 17, 2026 | [Apply](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700) |
 | Welo Global | Artemis AI Data Rater - English (Canada) | Data & ML/AI | 4–4 USD / per hour wage | India | Dec 14, 2026 | [Apply](https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3) |
 | Amazon | Systems Development Engineer I, FO Support, FO Support | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
 | Verifone | HR Technology Analyst | Other | B.Tech/BS | Bengaluru, Karnataka, India | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/verifone/jobs/8231733003) |
@@ -131,6 +130,7 @@ _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-fres
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| ABC Fitness | Junior AI Engineer-1 | new_grad | 2026-12-22 |
 | Welo Global | Artemis AI Data Rater - English (UK) | new_grad | 2026-12-22 |
 | R1 RCM | Software Engineer I | new_grad | 2026-12-22 |
 | Parspec | Software Engineer - 1 (Backend) | new_grad | 2026-12-21 |
@@ -148,7 +148,6 @@ _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-fres
 | AiPrise | Software Engineer I, Full Stack (Frontend Focused) (Bangalore, India) | new_grad | 2026-12-10 |
 | Take Two | Junior HR Technology Analyst | new_grad | 2026-12-10 |
 | agilon health | Associate Software Engineer | new_grad | 2026-12-09 |
-| Crowe | Junior AI Platform Engineer | new_grad | 2026-12-08 |
 
 </details>
 
@@ -167,7 +166,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,131 companies across 18 ATS platforms · 81% fetch success · completed in 498.9s · median detection latency 768 min · real posted dates on 92% of open roles._
+_Engine (last run): 6,131 companies across 18 ATS platforms · 85% fetch success · completed in 465.1s · median detection latency 768 min · real posted dates on 91% of open roles._
 
 ## Platforms Scraped
 
