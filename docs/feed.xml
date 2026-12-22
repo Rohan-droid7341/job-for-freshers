@@ -5,7 +5,23 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7341.github.io/job-for-freshers/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7341/job-for-freshers"/>
-  <updated>2026-12-22T06:28:48Z</updated>
+  <updated>2026-12-22T16:45:36Z</updated>
+  <entry>
+    <id>urn:intern-engine:lever:dnb:29bae4fa-f56b-47ad-9e47-4135f3b5f52d</id>
+    <title>Dun &amp; Bradstreet: Data Engineer I (R-20408)</title>
+    <link href="https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d"/>
+    <updated>2026-12-22T16:45:36Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Data &amp; ML/AI · Hyderabad - India · SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Eurofins:744000168497077</id>
+    <title>Eurofins: Infrastructure Windows IT System Engineer</title>
+    <link href="https://jobs.smartrecruiters.com/Eurofins/744000168497077"/>
+    <updated>2026-12-22T16:45:36Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Software · Bengaluru, KA, India · Azure</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:abcfinancial:/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700</id>
     <title>ABC Fitness: Junior AI Engineer-1</title>
@@ -13,14 +29,6 @@
     <updated>2026-12-17T12:51:35Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Data &amp; ML/AI · Hyderabad Office, India. · Python, Java, TypeScript, LLMs, Node.js</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:weloglobal:412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2</id>
-    <title>Welo Global: Artemis AI Data Rater - English (UK)</title>
-    <link href="https://jobs.lever.co/weloglobal/412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2"/>
-    <updated>2026-12-17T05:40:22Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Data &amp; ML/AI · India · 4–4 USD / per hour wage</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:weloglobal:812a2b59-cca6-4c21-aa65-24486cd298c3</id>
@@ -181,14 +189,6 @@
     <updated>2026-10-03T17:00:04Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Software · Noida · Python, SQL, Linux, Git, MongoDB</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:r1rcm:/job/Noida-India/Software-Engineer-I_R260000005491</id>
-    <title>R1 RCM: Software Engineer I</title>
-    <link href="https://r1rcm.wd1.myworkdayjobs.com/R1RCM/job/Noida-India/Software-Engineer-I_R260000005491"/>
-    <updated>2026-10-03T17:00:04Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Software · Noida, India · C#, JavaScript, SQL, LLMs, React</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:silabs:/job/Hyderabad/Engineer-I---Software-QA_20641-1</id>

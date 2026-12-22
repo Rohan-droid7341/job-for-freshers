@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**25 open roles · 4 new this week · 6,122 companies tracked · updated Dec 22, 2026 at 06:28 UTC**
+**25 open roles · 4 new this week · 6,131 companies tracked · updated Dec 22, 2026 at 16:45 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -23,8 +23,9 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Dun & Bradstreet | Data Engineer I (R-20408) 🆕 | Data & ML/AI | B.Tech/BS | Hyderabad - India | Dec 22, 2026 | [Apply](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) |
+| Eurofins | Infrastructure Windows IT System Engineer 🆕 | Software | B.Tech/BS | Bengaluru, KA, India | Dec 22, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168497077) |
 | ABC Fitness | Junior AI Engineer-1 | Data & ML/AI | 2+ Yrs<br>B.Tech/BS | Hyderabad Office, India. | Dec 17, 2026 | [Apply](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Hyderabad-Office-India/Junior-AI-Engineer-1_REQ-1700) |
-| Welo Global | Artemis AI Data Rater - English (UK) | Data & ML/AI | 4–4 USD / per hour wage | India | Dec 14, 2026 | [Apply](https://jobs.lever.co/weloglobal/412e9ac1-7ebe-4c0b-8df6-b47acd25fdb2) |
 | Welo Global | Artemis AI Data Rater - English (Canada) | Data & ML/AI | 4–4 USD / per hour wage | India | Dec 14, 2026 | [Apply](https://jobs.lever.co/weloglobal/812a2b59-cca6-4c21-aa65-24486cd298c3) |
 | Amazon | Systems Development Engineer I, FO Support, FO Support | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
 | Verifone | HR Technology Analyst | Other | B.Tech/BS | Bengaluru, Karnataka, India | Dec 11, 2026 | [Apply](https://job-boards.greenhouse.io/verifone/jobs/8231733003) |
@@ -41,7 +42,6 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 | Cigna Group | Automation Engineer Associate Analyst - Cigna Healthcare | Software | B.Tech/BS | Bengaluru, India | Nov 04, 2026 | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bengaluru-India/Automation-Engineer-Associate-Analysts---Cigna-Healthcare_26013237) |
 | Light & Wonder | Associate QA Engineer | Software | B.Tech/BS | Pune, India | Nov 03, 2026 | [Apply](https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Pune-India/Associate-QA-Engineer_R322953) |
 | The Hartford | IND Associate Software Engineer -  Red Team Engineer | Software | B.Tech/BS | India GCC-Puppalaguda Village | Oct 23, 2026 | [Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/India-GCC-Puppalaguda-Village/IND-Associate-Software-Engineer----Red-Team-Engineer_R2627341) |
-| R1 RCM | Software Engineer I | Software | B.Tech/BS | Noida, India | Aug 28, 2026 | [Apply](https://r1rcm.wd1.myworkdayjobs.com/R1RCM/job/Noida-India/Software-Engineer-I_R260000005491) |
 | ReliaQuest | Associate Software Engineer | Software | 0-1 Yr | Pune India Office | Aug 19, 2026 | [Apply](https://reliaquest.wd5.myworkdayjobs.com/ReliaQuest_Careers/job/Pune-India-Office/Associate-Software-Engineer_R15032) |
 | AspenTech | Software Quality Engineer I | Software | B.Tech/BS | Noida | Jul 07, 2026 | [Apply](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Noida/Software-Quality-Engineer-I_R9206) |
 | Silicon Laboratories | Engineer I - Software QA | Software | B.Tech/BS | Hyderabad | Feb 17, 2026 | [Apply](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Hyderabad/Engineer-I---Software-QA_20641-1) |
@@ -127,10 +127,12 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-freshers/#radar). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 16 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 18 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Welo Global | Artemis AI Data Rater - English (UK) | new_grad | 2026-12-22 |
+| R1 RCM | Software Engineer I | new_grad | 2026-12-22 |
 | Parspec | Software Engineer - 1 (Backend) | new_grad | 2026-12-21 |
 | Stripe | Software Engineer, New Grad | new_grad | 2026-12-21 |
 | Welocalize | Software Engineer I | new_grad | 2026-12-19 |
@@ -165,7 +167,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,122 companies across 18 ATS platforms · 95% fetch success · completed in 132.4s · median detection latency 768 min · real posted dates on 92% of open roles._
+_Engine (last run): 6,131 companies across 18 ATS platforms · 81% fetch success · completed in 498.9s · median detection latency 768 min · real posted dates on 92% of open roles._
 
 ## Platforms Scraped
 
