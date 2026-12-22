@@ -1275,6 +1275,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Alloy Partners",
+    "slug": "alloy-partners",
+    "ats": "workable"
+  },
+  {
     "name": "Allstate Insurance Company",
     "slug": "allstate",
     "ats": "workday",
@@ -9859,6 +9864,11 @@
     "site": "Echo_Logistics"
   },
   {
+    "name": "Echo Neurotechnologies",
+    "slug": "echo",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Echodyne",
     "slug": "echodynecorp",
     "ats": "greenhouse"
@@ -16935,6 +16945,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Kelvion",
+    "slug": "KelvionHoldingGmbH",
+    "ats": "smartrecruiters"
+  },
+  {
     "name": "Kemper",
     "slug": "kemper",
     "ats": "workday",
@@ -17007,6 +17022,13 @@
     "name": "Keycafe",
     "slug": "keycafe",
     "ats": "workable"
+  },
+  {
+    "name": "Keyera",
+    "slug": "keyera",
+    "ats": "workday",
+    "wd": "wd10",
+    "site": "Keyera_Careers"
   },
   {
     "name": "Keyfactor",
@@ -21245,6 +21267,11 @@
     "name": "New Relic",
     "slug": "newrelic",
     "ats": "greenhouse"
+  },
+  {
+    "name": "New Western Acquisitions",
+    "slug": "newwesterncorporate",
+    "ats": "lever"
   },
   {
     "name": "New York ISO",
@@ -27121,6 +27148,13 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Self-Help Credit Union",
+    "slug": "selfhelp",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "SELF_HELP_CAREERS"
+  },
+  {
     "name": "Semgrep",
     "slug": "semgrep",
     "ats": "ashby"
@@ -28491,6 +28525,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "SportsMed Physical Therapy",
+    "slug": "spineandsportsmed",
+    "ats": "lever"
+  },
+  {
     "name": "SpotDraft",
     "slug": "spotdraft",
     "ats": "smartrecruiters"
@@ -29563,6 +29602,11 @@
     "ats": "workday",
     "wd": "wd108",
     "site": "Tapestry_Careers"
+  },
+  {
+    "name": "Tapestry",
+    "slug": "tapestryenergy",
+    "ats": "greenhouse"
   },
   {
     "name": "Target",
@@ -31608,6 +31652,11 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "External"
+  },
+  {
+    "name": "UMRF Ventures Website",
+    "slug": "umrfventures",
+    "ats": "greenhouse"
   },
   {
     "name": "Unacademy",
