@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks **full-time fresher & new-grad tech jobs** for the **2026 & 2027 batch** across India — so you don't have to. Instead of refreshing Naukri, LinkedIn, and a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**23 open roles · 2 new this week · 6,131 companies tracked · updated Dec 23, 2026 at 13:33 UTC**
+**25 open roles · 4 new this week · 6,140 companies tracked · updated Dec 23, 2026 at 20:41 UTC**
 
 **⭐ Star this repo ⭐** to save it and get notified when new roles land.
 
@@ -19,10 +19,11 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 |---|---|---|---|---|---|---|
 | Amazon | Data Center Security Intern, Data Center Security | Data & ML/AI | B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 
-## New Grad — Entry Level (All Batches)  (22 open)
+## New Grad — Entry Level (All Batches)  (24 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Brillio | Associate Data Engineer - R01575048 🆕 | Data & ML/AI | 2+ Yrs<br>B.Tech/BS | Bangalore, Karnataka, India | Dec 23, 2026 | [Apply](https://jobs.lever.co/brillio-2/bf650bfa-58d1-42f2-b7b6-256edbd9e295) |
 | Dun & Bradstreet | Data Engineer I (R-20408) 🆕 | Data & ML/AI | B.Tech/BS | Hyderabad - India | Dec 22, 2026 | [Apply](https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d) |
 | Eurofins | Infrastructure Windows IT System Engineer 🆕 | Software | B.Tech/BS | Bengaluru, KA, India | Dec 22, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000168497077) |
 | Amazon | Systems Development Engineer I, FO Support, FO Support | Software | B.Tech/BS | Hyderabad, Telangana, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627762/systems-development-engineer-i-fo-support-fo-support) |
@@ -31,6 +32,7 @@ A self-updating engine that tracks **full-time fresher & new-grad tech jobs** fo
 | Eurofins | Infrastructure Workspace IT System Engineer | Software | M.Tech/MS | Bengaluru, KA, India | Dec 08, 2026 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165900229) |
 | Point72 | System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune | Software | — | India | Dec 03, 2026 | [Apply](https://boards.greenhouse.io/point72/jobs/8932971002?gh_jid=8932971002) |
 | GE Healthcare | Graduate Engineer Trainee | Software | B.Tech/BS | Bengaluru | Dec 03, 2026 | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Bengaluru/Graduate-Engineer-Trainee_R4050262-1) |
+| Sophos | Cyber Risk Analyst I 🆕 | Other | B.Tech/BS | India | Nov 26, 2026 | [Apply](https://jobs.ashbyhq.com/sophos/90c61488-308a-4c00-a2e0-c7473993d074) |
 | Aera Technology | Associate Developer Support Engineer | Software | 2+ Yrs<br>B.Tech/BS | Pune, India | Nov 25, 2026 | [Apply](https://jobs.lever.co/aeratechnology/df1fa5a4-db11-4bd1-95a7-79c08b3109d2) |
 | Welo Global | Associate Software Localization Engineer | Software | — | Gurgaon, India | Nov 18, 2026 | [Apply](https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95) |
 | AiPrise | Software Engineer I, Frontend (Bangalore, India) | Software | ₹15L – ₹30L • Offers Bonus<br>2+ Yrs | Bengaluru | Nov 11, 2026 | [Apply](https://jobs.ashbyhq.com/aiprise/4994f7fc-b974-420f-9823-32d6c493f5c2) |
@@ -125,7 +127,7 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-freshers/#radar). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 19 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 18 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -147,7 +149,6 @@ _42 companies on the [full radar](https://rohan-droid7341.github.io/job-for-fres
 | agilon health | Associate Software Engineer | new_grad | 2026-12-11 |
 | AiPrise | Software Engineer I, Full Stack (Frontend Focused) (Bangalore, India) | new_grad | 2026-12-10 |
 | Take Two | Junior HR Technology Analyst | new_grad | 2026-12-10 |
-| agilon health | Associate Software Engineer | new_grad | 2026-12-09 |
 
 </details>
 
@@ -166,7 +167,7 @@ Fresher job postings per week, from each role's real published date — redrawn 
 
 A Python engine reads public company hiring feeds directly, keeps the roles that match the fresher/new-grad scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions every 4 hours. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,131 companies across 18 ATS platforms · 95% fetch success · completed in 141.5s · median detection latency 768 min · real posted dates on 91% of open roles._
+_Engine (last run): 6,140 companies across 18 ATS platforms · 93% fetch success · completed in 469.4s · median detection latency 768 min · real posted dates on 92% of open roles._
 
 ## Platforms Scraped
 

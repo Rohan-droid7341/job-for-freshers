@@ -1,8 +1,29 @@
 {
- "generated_at": "2026-12-23T13:33:52Z",
+ "generated_at": "2026-12-23T20:41:12Z",
  "source": "https://github.com/Rohan-droid7341/job-for-freshers",
- "count": 23,
+ "count": 25,
  "jobs": [
+  {
+   "id": "lever:brillio-2:bf650bfa-58d1-42f2-b7b6-256edbd9e295",
+   "company": "Brillio",
+   "title": "Associate Data Engineer - R01575048",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://jobs.lever.co/brillio-2/bf650bfa-58d1-42f2-b7b6-256edbd9e295",
+   "posted_at": "2026-12-23T16:26:35Z",
+   "first_seen_at": "2026-12-23T20:41:12Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [
+    "Python",
+    "SQL",
+    "TensorFlow",
+    "LLMs"
+   ],
+   "source": "lever"
+  },
   {
    "id": "lever:dnb:29bae4fa-f56b-47ad-9e47-4135f3b5f52d",
    "company": "Dun & Bradstreet",
@@ -173,6 +194,22 @@
    "stipend": null,
    "skills": [],
    "source": "workday"
+  },
+  {
+   "id": "ashby:sophos:90c61488-308a-4c00-a2e0-c7473993d074",
+   "company": "Sophos",
+   "title": "Cyber Risk Analyst I",
+   "season": "new_grad",
+   "season_inferred": false,
+   "category": "Other",
+   "location": "India",
+   "url": "https://jobs.ashbyhq.com/sophos/90c61488-308a-4c00-a2e0-c7473993d074",
+   "posted_at": "2026-11-26T10:16:50.491+00:00",
+   "first_seen_at": "2026-12-23T20:41:12Z",
+   "salary": null,
+   "stipend": null,
+   "skills": [],
+   "source": "ashby"
   },
   {
    "id": "lever:aeratechnology:df1fa5a4-db11-4bd1-95a7-79c08b3109d2",
