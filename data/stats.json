@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T10:06:39Z",
-  "duration_seconds": 211.4,
-  "companies_total": 6140,
+  "generated_at": "2026-12-24T18:40:34Z",
+  "duration_seconds": 199.0,
+  "companies_total": 6145,
   "companies_by_source": {
-    "greenhouse": 1316,
+    "greenhouse": 1317,
     "lever": 503,
     "smartrecruiters": 863,
-    "workable": 274,
-    "ashby": 985,
+    "workable": 275,
+    "ashby": 986,
     "recruitee": 17,
-    "workday": 1734,
-    "rippling": 213,
+    "workday": 1735,
+    "rippling": 214,
     "oracle": 155,
     "amazon": 1,
     "breezy": 25,
@@ -22,47 +22,48 @@
     "eightfold": 1,
     "wellfound": 1
   },
-  "quarantined": 1800,
-  "fetched_ok": 4099,
-  "fetch_errors": 241,
+  "quarantined": 1843,
+  "fetched_ok": 4058,
+  "fetch_errors": 244,
   "errors_by_source": {
-    "workday": 227,
-    "greenhouse": 4,
+    "lever": 3,
+    "workday": 204,
     "ashby": 2,
-    "recruitee": 1,
-    "lever": 1,
-    "workable": 5,
-    "oracle": 1
+    "greenhouse": 32,
+    "rippling": 1,
+    "oracle": 1,
+    "workable": 1
   },
-  "fetch_success_rate": 0.944,
-  "roles_matched": 15,
+  "fetch_success_rate": 0.943,
+  "roles_matched": 16,
   "roles_cycle_inferred": 0,
-  "dropped_no_year_in_title": 874,
+  "dropped_no_year_in_title": 865,
   "dropped_offcycle_by_text": 0,
   "roles_by_source": {
     "lever": 5,
     "ashby": 2,
     "amazon": 2,
+    "oracle": 1,
     "smartrecruiters": 2,
     "greenhouse": 2,
     "rippling": 2
   },
   "roles_by_cycle": {
-    "new_grad": 14,
+    "new_grad": 15,
     "2027": 1
   },
   "roles_by_region": {
-    "India": 15
+    "India": 16
   },
-  "posted_date_coverage": 0.92,
-  "enriched_this_run": 0,
-  "enrichment_detail_fetches": 0,
+  "posted_date_coverage": 0.923,
+  "enriched_this_run": 1,
+  "enrichment_detail_fetches": 1,
   "purged_this_run": 0,
-  "new_this_run": 0,
-  "open_total": 25,
+  "new_this_run": 1,
+  "open_total": 26,
   "detection_latency": {
     "median_minutes": 767.5,
-    "sample_size": 87,
+    "sample_size": 88,
     "window_days": 7
   },
   "posting_lifetime": {
