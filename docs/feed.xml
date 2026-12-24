@@ -5,15 +5,7 @@
   <subtitle>Auto-detected fresher jobs, newest finds first.</subtitle>
   <link href="https://rohan-droid7341.github.io/job-for-freshers/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7341/job-for-freshers"/>
-  <updated>2026-12-23T20:41:12Z</updated>
-  <entry>
-    <id>urn:intern-engine:lever:brillio-2:bf650bfa-58d1-42f2-b7b6-256edbd9e295</id>
-    <title>Brillio: Associate Data Engineer - R01575048</title>
-    <link href="https://jobs.lever.co/brillio-2/bf650bfa-58d1-42f2-b7b6-256edbd9e295"/>
-    <updated>2026-12-23T20:41:12Z</updated>
-    <category term="new_grad"/>
-    <summary>new_grad · Data &amp; ML/AI · Bangalore, Karnataka, India · Python, SQL, TensorFlow, LLMs</summary>
-  </entry>
+  <updated>2026-12-24T01:21:06Z</updated>
   <entry>
     <id>urn:intern-engine:ashby:sophos:90c61488-308a-4c00-a2e0-c7473993d074</id>
     <title>Sophos: Cyber Risk Analyst I</title>
@@ -21,6 +13,14 @@
     <updated>2026-12-23T20:41:12Z</updated>
     <category term="new_grad"/>
     <summary>new_grad · Other · India</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:brillio-2:bf650bfa-58d1-42f2-b7b6-256edbd9e295</id>
+    <title>Brillio: Associate Data Engineer - R01575048</title>
+    <link href="https://jobs.lever.co/brillio-2/bf650bfa-58d1-42f2-b7b6-256edbd9e295"/>
+    <updated>2026-12-23T20:41:12Z</updated>
+    <category term="new_grad"/>
+    <summary>new_grad · Data &amp; ML/AI · Bangalore, Karnataka, India · Python, SQL, TensorFlow, LLMs</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:dnb:29bae4fa-f56b-47ad-9e47-4135f3b5f52d</id>
