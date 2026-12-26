@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-26T09:43:07Z",
-  "duration_seconds": 134.0,
-  "companies_total": 6168,
+  "generated_at": "2026-12-26T17:38:39Z",
+  "duration_seconds": 131.6,
+  "companies_total": 6198,
   "companies_by_source": {
-    "greenhouse": 1318,
+    "greenhouse": 1323,
     "lever": 503,
     "smartrecruiters": 864,
     "workable": 275,
-    "ashby": 987,
+    "ashby": 988,
     "recruitee": 17,
-    "workday": 1749,
-    "rippling": 220,
-    "oracle": 155,
+    "workday": 1761,
+    "rippling": 224,
+    "oracle": 161,
     "amazon": 1,
-    "breezy": 25,
+    "breezy": 27,
     "custom": 15,
     "indeed": 9,
     "internshala": 6,
@@ -22,20 +22,20 @@
     "eightfold": 1,
     "wellfound": 1
   },
-  "quarantined": 1815,
-  "fetched_ok": 4139,
-  "fetch_errors": 214,
+  "quarantined": 1865,
+  "fetched_ok": 4129,
+  "fetch_errors": 204,
   "errors_by_source": {
-    "workday": 173,
-    "greenhouse": 35,
-    "workable": 3,
-    "ashby": 2,
+    "workday": 188,
+    "greenhouse": 10,
+    "workable": 4,
+    "ashby": 1,
     "lever": 1
   },
-  "fetch_success_rate": 0.951,
-  "roles_matched": 16,
+  "fetch_success_rate": 0.953,
+  "roles_matched": 15,
   "roles_cycle_inferred": 0,
-  "dropped_no_year_in_title": 864,
+  "dropped_no_year_in_title": 858,
   "dropped_offcycle_by_text": 0,
   "roles_by_source": {
     "lever": 5,
@@ -44,15 +44,14 @@
     "oracle": 1,
     "smartrecruiters": 2,
     "greenhouse": 2,
-    "rippling": 2,
-    "workday": 1
+    "rippling": 2
   },
   "roles_by_cycle": {
-    "new_grad": 15,
+    "new_grad": 14,
     "2027": 1
   },
   "roles_by_region": {
-    "India": 16
+    "India": 15
   },
   "posted_date_coverage": 0.92,
   "enriched_this_run": 0,
